@@ -1,0 +1,12 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Simple S3 bucket via CloudFormation
+
+Resources:
+  MyS3Bucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: my-vocareum-lab-bucket-12345  # change to unique name
+      AccessControl: Private
+      Tags:
+        - Key: Environment
+          Value: Lab
